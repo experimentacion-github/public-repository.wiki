@@ -1,0 +1,1 @@
+Esto sería una página de instalación por ejemplo.
